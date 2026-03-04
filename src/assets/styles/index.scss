@@ -1,0 +1,82 @@
+@import './variables/index.scss';
+@import './fonts/index.scss';
+@import './mixins/index.scss';
+@import './modifiers/index.scss';
+@import './functions/index.scss';
+
+:root {
+    --addButtonBg: #111827;
+    --addButtonBorder: #111827;
+    --addButtonHoverBg: #1f2937;
+    --addButtonText: #f9fafb;
+    --addButtonTextHover: #ffffff;
+    --warningBannerBg: #eef2ff;
+    --warningBannerBorder: rgba(99, 102, 241, 0.18);
+    --warningBannerText: #334155;
+    --warningBannerAccentStart: #6366f1;
+    --warningBannerAccentEnd: #60a5fa;
+    --inputBg: #ffffff;
+    --inputBorder: #d8deea;
+    --inputHoverBorder: #c6cfde;
+    --inputFocusBorder: #7c8db0;
+    --inputFocusRing: rgba(124, 141, 176, 0.18);
+    --inputPlaceholderColor: #98a2b3;
+    --inputColor: #111827;
+    --labelColor: #5b6475;
+    --titleColor: #0f172a;
+    --iconMutedColor: #6b7280;
+    --iconMutedHoverColor: #1f2937;
+    --errorBorder: #ef4444;
+    --pageBg: #f3f5f9;
+    --surfaceHoverBg: #f8fafc;
+    --surfaceBg: #ffffff;
+    --surfaceBorder: #e6eaf2;
+    --surfaceBorderHover: #d0d7e6;
+    --surfaceBorderActive: #c8d3e6;
+    --textPrimary: #111827;
+    --textOnDark: #ffffff;
+    --shadowSoft: 0 14px 34px rgba(16, 24, 40, 0.08);
+    --shadowButton: 0 8px 20px rgba(17, 24, 39, 0.16);
+    --shadowButtonHover: 0 14px 28px rgba(17, 24, 39, 0.24);
+    --shadowButtonActive: 0 6px 14px rgba(17, 24, 39, 0.2);
+    --shadowSecondaryButton: 0 6px 14px rgba(15, 23, 42, 0.06);
+    --shadowCardHover: 0 18px 38px rgba(16, 24, 40, 0.1);
+    --toastTextColor: #ffffff;
+    --toastShadow: 0 14px 28px rgba(15, 23, 42, 0.2);
+    --toastBorder: rgba(255, 255, 255, 0.22);
+    --toastBg: rgba(51, 65, 85, 0.95);
+    --toastSuccessBg: rgba(17, 94, 89, 0.95);
+    --toastErrorBg: rgba(153, 27, 27, 0.95);
+    --toastWarningBg: rgba(146, 64, 14, 0.95);
+    --toastInfoBg: rgba(30, 64, 175, 0.95);
+    --toastCloseBg: rgba(255, 255, 255, 0.16);
+    --toastCloseBgHover: rgba(255, 255, 255, 0.24);
+    --iconPrimaryHoverColor: #004085;
+    --iconSecondaryHoverColor: #545b62;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}

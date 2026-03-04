@@ -1,0 +1,10 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "composite": true,
+        "isolatedModules": true,
+        "lib": ["DOM", "ESNext"]
+    },
+    "include": ["env.d.ts", "src/**/*.vue", "src/**/*.ts", "src/**/*.tsx", "src/**/*.json"],
+    "exclude": ["src/**/__tests__/*", "src/**/__mocks__/*"]
+}
